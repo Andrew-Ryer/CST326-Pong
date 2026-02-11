@@ -375,7 +375,7 @@ MonoBehaviour:
   paddleSpeed: 4
   minZ: -3
   maxZ: 3
-  moveAction: {fileID: 987641623}
+  moveAction: {fileID: 1529384237}
 --- !u!54 &283251903
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -935,7 +935,7 @@ MonoBehaviour:
   paddleSpeed: 4
   minZ: -3
   maxZ: 3
-  moveAction: {fileID: 1298763384}
+  moveAction: {fileID: 1982041262}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -985,34 +985,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &987641623
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
-  m_Name: Right/New action
-  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
-  m_Asset: {fileID: -944628639613478452, guid: 2c90974a872789a46adf935d486627c6, type: 3}
-  m_ActionId: db5a2344-abaf-4197-b20c-9488635d0634
---- !u!114 &1298763384
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
-  m_Name: Left/New action
-  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
-  m_Asset: {fileID: -944628639613478452, guid: 8b1b97ea92ffaa945bf21454c29b9363, type: 3}
-  m_ActionId: f8a10b51-7337-4ae1-9c3e-76b220df6571
 --- !u!1 &1301671967
 GameObject:
   m_ObjectHideFlags: 0
@@ -1153,6 +1125,20 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 126
   m_CollisionDetection: 0
+--- !u!114 &1529384237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
+  m_Name: Right/New action
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
+  m_Asset: {fileID: -944628639613478452, guid: 2c90974a872789a46adf935d486627c6, type: 3}
+  m_ActionId: db5a2344-abaf-4197-b20c-9488635d0634
 --- !u!1 &1532026707
 GameObject:
   m_ObjectHideFlags: 0
@@ -1459,6 +1445,20 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 126
   m_CollisionDetection: 0
+--- !u!114 &1982041262
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
+  m_Name: Left/New action
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
+  m_Asset: {fileID: -944628639613478452, guid: 8b1b97ea92ffaa945bf21454c29b9363, type: 3}
+  m_ActionId: f8a10b51-7337-4ae1-9c3e-76b220df6571
 --- !u!1 &2072522327
 GameObject:
   m_ObjectHideFlags: 0
